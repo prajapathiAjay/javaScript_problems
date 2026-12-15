@@ -1,0 +1,19 @@
+// reverse a string
+
+
+function reverseStrng(string){
+ let reverse=''
+ for(let i=string.length-1;i>=0;i--){
+ reverse=reverse+string[i]
+
+ }
+ console.log(reverse)
+ return reverse
+
+
+}
+
+reverseStrng("Ajay")
+
+
+
